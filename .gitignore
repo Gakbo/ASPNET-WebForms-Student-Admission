@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+
+# NuGet packages (Visual Studio restores them from packages.config)
+packages/
+
+# Visual Studio and IIS Express
+.vs/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+
+# Logs
+*.log
+
+# Course documents (may contain personal information)
+*.docx
+
+# OS files
+Thumbs.db
+.DS_Store
